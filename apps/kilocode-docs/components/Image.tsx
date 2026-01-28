@@ -23,8 +23,8 @@ export function Image({ src, alt, width, height, caption }: ImageProps) {
 			{caption && (
 				<figcaption
 					style={{
-						display: "table-caption",
-						captionSide: "bottom",
+						display: "block",
+						width: "100%",
 						fontStyle: "italic",
 						textAlign: "center",
 						marginTop: "0.5rem",
